@@ -17,7 +17,7 @@ As written in one of Slice's tutorials, stop the abuse of stocks. It is barely n
 
 ***
 
-Strings must end with a null character (`\0`, called NUL in ASCII). That tells the compiler where the strings ends, so functions like 'strlen' may be used. Also, a common mistake is to use `MAX_PLAYER_NAME` instead of `MAX_PLAYER_NAME +1` - you haveto give it a one cell space for the null character.
+Strings must end with a null character (`\0`, called NUL in ASCII). That tells the compiler where the strings ends, so functions like `strlen` may be used. Also, a common mistake is to use `MAX_PLAYER_NAME` instead of `MAX_PLAYER_NAME +1` - you haveto give it a one cell space for the null character.
 
 
 ***
