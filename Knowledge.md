@@ -10,6 +10,9 @@ Public functions cannot return strings. Instead, you have to call your own funct
 
 Parameters in functions are locally declared.
 
+***
+
+
 As written in one of Slice's tutorials, stop the abuse of stocks. It is barely needed. Stocks should be for internal use (includes) and that is only when the function or variable may not be used. Use `static stock`.
 
 ***
