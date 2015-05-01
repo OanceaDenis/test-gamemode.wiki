@@ -1,3 +1,5 @@
+# Share your knowledge
+ 
 An important rule of PAWN is that public functions must always be forwarded, otherwise you will receive warnings from the compiler. To forward, copy the function's prototype (followed by a semi-colon) and add a `forward` keyword in front of it.  
 
 ***
@@ -7,8 +9,6 @@ Public functions cannot return strings. Instead, you have to call your own funct
 ***
 
 Parameters in functions are locally declared.
-
-***
 
 As written in one of Slice's tutorials, stop the abuse of stocks. It is barely needed. Stocks should be for internal use (includes) and that is only when the function or variable may not be used. Use `static stock`.
 
